@@ -1,6 +1,6 @@
-# Fonctionnement du laboratoire
+# Architecture envisagée pour la recherche automatisée
 
-> Document de conception. Le [README](../README.md) distingue les fonctions disponibles en version 0.1 des étapes à venir. Les numéros de fiches renvoient au [carnet](carnet.md).
+> Proposition à discuter. Les numéros de fiches renvoient au [carnet](carnet.md) et les codes H01 à H12 au [catalogue des hypothèses](hypotheses.csv).
 
 ## Du lien partagé au rapport
 
@@ -19,7 +19,7 @@ Une **campagne** regroupe une question, un marché, un calendrier, des référen
 
 ## Degré d’autonomie visé
 
-**Au départ.** L’utilisateur et Claude précisent les hypothèses. Le programme construit automatiquement les variantes autorisées, les simule et produit le rapport. Le lot est relançable hors ligne sur des données conservées. Aucun appel de modèle n’est nécessaire à chaque cotation.
+**Au départ.** L’utilisateur et Claude précisent les hypothèses. Un programme pourrait construire les variantes autorisées, les simuler et produire le rapport. L’objectif serait de pouvoir reproduire le lot hors ligne sur des données conservées. Aucun appel de modèle n’est nécessaire à chaque cotation.
 
 **Après stabilisation.** Une file de tâches peut récupérer de nouvelles données, vérifier la qualité, lancer les campagnes autorisées et suivre les candidats en parallèle. Le système rapproche les nouvelles idées des échecs archivés en comparant leur comportement. Il distingue une hypothèse économique nouvelle d’une variante déjà essayée.
 
@@ -31,11 +31,11 @@ Une **campagne** regroupe une question, un marché, un calendrier, des référen
 - Le générateur peut soumettre une idée. Le moteur de validation conserve seul le calendrier de test, les seuils et le journal. Rendre l’historique non modifiable depuis le processus de génération et sauvegarder les campagnes.
 - Le moteur calcule les signaux avec les seules observations publiées et reçues avant la décision. Les calculs de performance accèdent séparément aux données postérieures.
 - Les limites de temps, stockage, téléchargement, nombre d’essais et budget sont définies par campagne. En cas de panne, consigner le motif et suspendre les nouveaux calculs concernés.
-- Le laboratoire initial n’a aucune clé de trading, permission de mouvement de fonds ni route d’envoi d’ordres. Une exécution réelle serait un projet distinct.
+- Le périmètre envisagé exclut les clés de trading, les mouvements de fonds et l’envoi d’ordres. Une exécution réelle serait un projet distinct.
 
 ## Outils et coûts
 
-| Besoin | Premier choix | Quand élargir |
+| Besoin | Options à examiner | Quand élargir |
 |---|---|---|
 | Calcul sur Mac | Python, pandas ou Polars, fichiers Parquet, DuckDB | Quand les volumes et les délais sont mesurés |
 | Registre | CSV journalisé et données versionnées | MLflow dès que les essais ou les paramètres deviennent difficiles à retrouver |
@@ -48,7 +48,9 @@ Claude Pro donne accès à Claude Code dans les limites du forfait. L’API Anth
 
 Sources officielles à recontrôler au démarrage • [Claude Pro](https://support.claude.com/en/articles/8325606-what-is-the-pro-plan) · [Facturation de l’API](https://support.claude.com/en/articles/9876003-why-is-claude-api-usage-billed-separately-from-my-paid-claude-plan) · [Claude Code](https://code.claude.com/docs/en/overview).
 
-## Contrat de données minimal
+## Informations à conserver
+
+Voir aussi les [données nécessaires à l’exemple BTC](donnees.md) et le [guide des dépôts externes](depots.md).
 
 Pour chaque observation, conserver l’instrument, la plateforme, la source, l’unité, le fuseau UTC, l’heure économique de l’événement, l’heure de publication et l’heure de disponibilité au moteur. Documenter les anomalies, corrections et absences. Pour un ordre simulé, conserver aussi le prix demandé, les quantités disponibles, le prix obtenu, le délai et la raison d’un éventuel refus.
 

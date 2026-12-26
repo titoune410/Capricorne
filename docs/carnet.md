@@ -22,7 +22,7 @@ Avant le premier essai, écrire la règle, sa justification économique, le rés
 
 **Exemple publié.** Sur des prix aléatoires, l’auteur rapporte que la meilleure de 2 000 règles fait passer 10 000 $ fictifs à environ 27 000 $ en sept ans. Sur les trois années suivantes, le ratio de Sharpe médian annoncé tombe à −0,04. L’exemple illustre le risque de choisir un gagnant par hasard.
 
-**Point à corriger.** Dans le code, chaque règle distincte peut consulter une fois les mêmes 30 % de données finales. Si ces résultats orientent les règles suivantes, la période perd son indépendance. Figer les candidats et les critères avant une seule évaluation finale du groupe. Après modification, attendre de nouvelles données.
+**Réserve.** Dans l’exemple de Ryven, chaque règle distincte peut consulter une fois les mêmes 30 % de données finales. Si ces résultats orientent les règles suivantes, la période perd son indépendance. Figer les candidats et les critères avant une seule évaluation finale du groupe. Après modification, attendre de nouvelles données.
 
 **Test du système.** Vérifier qu’il sait écarter des signaux aléatoires et repérer un effet connu introduit volontairement dans des données simulées.
 
@@ -51,7 +51,7 @@ Avant le premier essai, écrire la règle, sa justification économique, le rés
 
 **Idée.** Séparer la recherche de signaux, leur traduction en règles, le test, la critique indépendante et le suivi en simulation.
 
-**Test.** Introduire volontairement dans une stratégie fictive une donnée publiée après le signal. Vérifier que le contrôleur la refuse et ne puisse pas modifier le test pour obtenir une validation.
+**Test.** Introduire volontairement dans une stratégie fictive une donnée publiée après le signal. Vérifier que le contrôleur la refuse et ne peut pas modifier le test pour obtenir une validation.
 
 ### 04 · Khairallah — Adapter la stratégie aux conditions de marché
 
@@ -69,7 +69,7 @@ Avant le premier essai, écrire la règle, sa justification économique, le rés
 
 **Hypothèse.** Après une chute horaire d’au moins 2 %, le BTC rebondit-il davantage si le dernier taux de financement publié dépassait le 90ᵉ percentile des 90 jours précédents ?
 
-**Test.** Sur une seule plateforme, comparer ces baisses aux autres baisses admissibles. Ignorer les nouveaux signaux pendant quatre heures. Simuler l’achat au premier prix vendeur disponible et la sortie quatre heures plus tard au prix acheteur. Déduire les frais et intégrer le financement reçu ou payé. Publier les effectifs et l’incertitude sur l’écart de rendement.
+**Test.** Sur une seule plateforme, comparer ces baisses aux autres baisses admissibles. Ignorer les nouveaux signaux jusqu’à la sortie prévue. Simuler l’achat au premier prix vendeur disponible et la sortie quatre heures plus tard au prix acheteur. Déduire les frais. Sur un contrat perpétuel, intégrer le financement reçu ou payé. Dans la [variante au comptant](protocole.md), le taux sert uniquement d’indicateur. Publier les effectifs et l’incertitude sur l’écart de rendement.
 
 ### 06 · Naivy — Estimer un prix et simuler les ordres
 
@@ -116,7 +116,7 @@ Les liens renvoient aux articles, aux dépôts de code et à la documentation de
 
 OKX indique proposer des historiques de financement des contrats perpétuels depuis mars 2022 et de profondeur du carnet d’ordres depuis mars 2023. Vérifier la couverture du contrat choisi, les droits d’accès et les éventuelles interruptions. Tardis permet de télécharger le premier jour de chaque mois sans clé pour tester la lecture des fichiers.
 
-**Test pour la fiche 05.** Commencer par une journée. Reconstituer les meilleures offres de vente et d’achat, leur quantité et leur horodatage. Simuler une entrée après le délai de décision, une sortie quatre heures plus tard, puis soustraire les frais et comptabiliser le financement effectivement versé ou reçu. Garder la même plateforme et le même contrat pour toutes les séries. Des premiers jours du mois isolés ne permettent pas d’évaluer la stratégie.
+**Test pour la fiche 05.** Commencer par une journée. Reconstituer les meilleures offres de vente et d’achat, leur quantité et leur horodatage. Simuler une entrée après le délai de décision, une sortie quatre heures plus tard, puis soustraire les frais. Distinguer les prix au comptant des indicateurs du perpétuel sur la même plateforme. Comptabiliser le financement uniquement en cas de position simulée sur le perpétuel. Des premiers jours du mois isolés ne permettent pas d’évaluer la stratégie.
 
 ### 10 · arch — Vérifier si une variante bat vraiment la référence
 

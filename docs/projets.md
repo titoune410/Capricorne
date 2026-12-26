@@ -1,12 +1,12 @@
 # Du laboratoire aux stratégies candidates
 
-> Document de conception. Le [README](../README.md) distingue les fonctions disponibles en version 0.1 des étapes à venir. Les numéros de fiches renvoient au [carnet](carnet.md).
+> Proposition à discuter. Les numéros de fiches renvoient au [carnet](carnet.md) et les codes H01 à H12 au [catalogue des hypothèses](hypotheses.csv).
 
 ## Cinq modèles, trois fonctions distinctes
 
-Le modèle 5 est le projet principal. Les modèles 1, 3 et 4 fournissent des questions de marché à tester en série. Le modèle 2 répartirait le risque entre stratégies à un stade ultérieur. Les codes H01 à H12 du catalogue des hypothèses désignent les hypothèses individuelles.
+Le modèle 5 décrit la comparaison automatique des stratégies. Les modèles 1, 3 et 4 fournissent des questions de marché à tester en série. Le modèle 2 répartirait le risque entre stratégies à un stade ultérieur.
 
-### M5 · Laboratoire automatisé • Priorité immédiate
+### M5 · Laboratoire automatisé • Objectif de recherche
 
 **But.** À partir d’une observation, générer un groupe restreint de règles explicites, automatiser leurs tests, documenter leurs échecs et publier un rapport. Une campagne peut se terminer sans candidat.
 
@@ -14,7 +14,7 @@ Le modèle 5 est le projet principal. Les modèles 1, 3 et 4 fournissent des que
 
 **Critère de réussite.** Les résultats sont reproductibles et une règle qui exploite artificiellement le futur est détectée. Un redémarrage ne duplique aucun essai. Une amélioration n’est reconnue que sur un échantillon distinct, après coûts. Voir les fiches 01 à 03, 09 et 10.
 
-### M1 · Chutes rapides et rebonds • Premier lot
+### M1 · Chutes rapides et rebonds • Exemple de première étude
 
 **Hypothèse économique.** Des ventes forcées pourraient entraîner un mouvement excessif de courte durée. Une chute peut aussi refléter une information durable. La baisse de prix seule ne prouve aucune liquidation.
 
@@ -60,4 +60,4 @@ Le modèle 5 est le projet principal. Les modèles 1, 3 et 4 fournissent des que
 
 ## Questions encore ouvertes
 
-Quelles données continues peut-on obtenir et conserver ? Quelle durée de calcul la machine supporte-t-il sans interruption ? Combien d’événements indépendants subsistent après chaque filtre ? Quel montant en euros reste-t-il une fois les coûts fixes inclus ? Les réponses conditionnent le choix du prochain lot.
+Quelles données continues peut-on obtenir et conserver ? Quelle durée de calcul la machine supporte-t-elle sans interruption ? Combien d’événements indépendants subsistent après chaque filtre ? Quel montant en euros reste-t-il une fois les coûts fixes inclus ? Les réponses conditionnent le choix du prochain lot.

@@ -1,26 +1,22 @@
-# Feuille de route
+# Questions à trancher avant tout développement
 
-## 0.1 · Livré en simulation
+Le travail actuel consiste à documenter les choix possibles. L’ordre ci-dessous sert à repérer les questions qui pourraient rendre les suivantes inutiles.
 
-- Lecture d’un fichier horaire UTC, coupure temporelle, gestion des champs facultatifs.
-- Générateur reproductible de données synthétiques.
-- Deux références et quatre règles BTC évaluées par lots, avec coûts et délai.
-- Journal par événement, comparaison aléatoire descriptive, résumé JSON et rapport HTML.
-- Tests sur un choc connu, un champ futur, les trous, les frais, les refus et les relances.
-
-## Prochaines étapes et critères de passage
-
-| Priorité | Travail | Contrôle attendu |
+| Étape | Question ouverte | Document à compléter |
 |---|---|---|
-| 1 | Adaptateur pour une source historique autorisée | Une journée reconstituée à la main et un bilan des trous sur le préchauffage de 90 jours |
-| 2 | Registre durable des campagnes et des échecs techniques | Deux tentatives identiques, même campagne, deux traces d’exécution, aucun résultat écrasé |
-| 3 | Exécution à granularité plus fine | Comparaison des prix réellement accessibles, du délai, de la profondeur et des coûts variables |
-| 4 | Validation chronologique | Période de confirmation inaccessible au développement, fenêtres non chevauchantes, résultats des témoins publiés |
-| 5 | Comparaisons multiples | Séries quotidiennes alignées, intervalles par blocs et correction documentée sur la famille complète |
-| 6 | Suivi en temps réel sans ordre | Reprise après coupure et mesure des écarts entre exécutions simulées et cotations reçues |
+| 1 · Objectif | Quelle comparaison rendrait une stratégie intéressante et quel résultat ferait abandonner la piste ? | [Projets](projets.md) et [hypothèses](hypotheses.csv) |
+| 2 · Faisabilité | Sur quelles dates les prix accessibles, les quantités et les signaux sont-ils disponibles ensemble ? Quels sont les coûts et les droits d’usage des données ? | [Besoins en données](donnees.md) |
+| 3 · Comparaison | Quels témoins, délais, frais et limites d’exposition retenir pour toutes les variantes ? | [Protocole](protocole.md) |
+| 4 · Solidité | Combien d’essais autoriser ? Comment traiter les observations liées et isoler la période de confirmation ? | [Protocole](protocole.md) et fiches 01 et 10 du [carnet](carnet.md) |
+| 5 · Outils | Quelles fonctions sont déjà couvertes par des outils existants ? Quelles limites subsistent ? | [Dépôts](depots.md) et [architecture](architecture.md) |
 
-Pour les phases suivantes, le laboratoire peut accepter de nouvelles règles déclaratives proposées par une IA. Évaluer les idées sur des données non utilisées pour les inventer. Les paramètres et seuils doivent être fixés avant la lecture des résultats.
+## Décisions encore ouvertes pour l’exemple BTC
 
-## Reprise avec un assistant de développement
+- **Marché.** Choisir une plateforme, une paire au comptant et le contrat perpétuel qui fournirait les indicateurs. Vérifier leurs périodes de cotation communes.
+- **Délais et coûts.** Documenter un délai plausible entre observation et achat, puis un scénario moins favorable. Éviter de compter deux fois l’écart entre les prix d’achat et de vente.
+- **Qualité des observations.** Fixer l’ancienneté maximale des cotations et des indicateurs. Si l’encours historique manque, signaler que H03 est bloquée.
+- **Conclusion.** Préciser le nombre minimal d’événements indépendants et l’écart net qui justifierait de poursuivre. Un résultat imprécis doit pouvoir rester indéterminé.
 
-> Lis le README et le protocole. Lance les tests et la démonstration. Explique les règles disponibles et leurs limites. Travaille sur la première étape non réalisée, avec des données locales et une simulation hors ligne. Garde les tests existants et ajoute un cas qui échoue avant le correctif. N’utilise aucun compte de trading. Signale les données absentes et présente les résultats avant de changer les hypothèses.
+## Suivi des décisions
+
+Dans la fiche concernée, noter la date, la question, les sources consultées, les objections, la décision et ce qui la ferait réexaminer. Conserver les pistes abandonnées avec leur motif pour éviter de les redécouvrir sous un autre nom.

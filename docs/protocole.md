@@ -1,17 +1,17 @@
 # Protocole proposé pour le premier lot
 
-> Document de conception. Le [README](../README.md) distingue les fonctions disponibles en version 0.1 des étapes à venir. Les numéros de fiches renvoient au [carnet](carnet.md).
+> Proposition à discuter. Les numéros de fiches renvoient au [carnet](carnet.md) et les codes H01 à H12 au [catalogue des hypothèses](hypotheses.csv).
 
 **Version de travail.** Tous les seuils ci-dessous sont des conventions de recherche à arrêter avant l’essai. Aucun chiffre n’est issu d’une optimisation sur BTC. Les idées du carnet sont confrontées au même scénario pour isoler l’effet de chaque filtre. Les règles H02 à H04 et les conventions de prix au comptant sont des propositions ajoutées pour ce dossier.
 
 ## 1 · Un événement commun
 
 - Sur une seule place et une seule paire BTC au comptant, prendre le milieu des meilleurs prix acheteur et vendeur connus à la fin de chaque heure UTC. Rejeter les observations trop anciennes selon une tolérance déclarée. Calculer le rendement sur la dernière heure.
-- Un recul d’au moins 2 % définit un événement. Bloquer les événements suivants jusqu’à la fin de la fenêtre complète de quatre heures, même pour les variantes qui n’achètent pas. Ne jamais sélectionner la première chute en examinant les suivantes.
+- Un recul d’au moins 2 % définit un événement. Bloquer les événements suivants jusqu’à la fin de la fenêtre commune, qui inclut le délai d’entrée et les quatre heures de détention, même pour les variantes qui n’achètent pas. Ne jamais sélectionner la première chute en examinant les suivantes.
 - **B0, témoin principal.** À chaque événement admissible, simuler un achat de même taille au premier prix vendeur accessible après le délai défini. Revendre quatre heures après l’entrée au prix acheteur accessible, avec le même modèle de délai. Limiter la taille par la profondeur et le capital disponible.
 - **B1, témoin secondaire.** Conserver les liquidités. Pour distinguer un avantage de sélection d’une baisse mécanique de l’exposition, ajouter des sous-échantillons aléatoires de B0 ayant la même fréquence d’entrée, avec tirages et graines enregistrés.
 
-## 2 · Variantes automatiques
+## 2 · Variantes à comparer automatiquement
 
 | Code | Règle à appliquer à chaque événement | Interprétation à vérifier |
 |---|---|---|
@@ -44,7 +44,7 @@ L’exécution étant au comptant, les paiements du perpétuel n’entrent pas d
 
 **Incertitude.** Employer des blocs temporels plutôt que de mélanger des observations liées. Proposer un intervalle à 95 % et consigner la taille des blocs. Si plusieurs variantes concourent, appliquer le test SPA à la famille complète sur les pertes quotidiennes alignées, puis une procédure adaptée comme StepM pour attribuer un résultat individuel. Fixer les paramètres avant lecture. Un échantillon trop court, même avec un Sharpe élevé, reste indéterminé.
 
-## 5 · Tests de contrôle du moteur
+## 5 · Contrôles à prévoir pour une future simulation
 
 | Contrôle | Résultat attendu |
 |---|---|
