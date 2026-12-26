@@ -1,0 +1,70 @@
+id,type,ressource,url,renvoi
+S01,Publication X,Article du 24 décembre · @imryven,https://x.com/imryven/status/2136170259040133551,Fiche 01
+S02,Publication X,Publication du 25 décembre · @imryven,https://x.com/imryven/status/2136537150128624120,Fiche 02
+S03,Dépôt ou code,purgedcv,https://github.com/eslazarev/purged-cross-validation,Fiche 02
+S04,Données ou documentation,MLflow,https://mlflow.org/docs/latest/ml/tracking/,Fiche 02
+S05,Dépôt ou code,FINSABER,https://github.com/waylonli/FINSABER,Fiche 02
+S06,Recherche,résultats sur actions,https://arxiv.org/abs/2505.07078,Fiche 02
+S07,Dépôt ou code,HftBacktest,https://github.com/nkaz001/hftbacktest,Fiche 02
+S08,Données ou documentation,Le rejeu historique ne modélise pas l’impact de son propre ordre,https://hftbacktest.readthedocs.io/en/latest/order_fill.html,Fiche 02
+S09,Dépôt ou code,cvxportfolio,https://github.com/cvxgrp/cvxportfolio,Fiche 02
+S10,Dépôt ou code,PyPortfolioOpt,https://github.com/PyPortfolio/PyPortfolioOpt,Fiche 02
+S11,Dépôt ou code,NautilusTrader,https://github.com/nautechsystems/nautilus_trader,Fiche 02
+S12,Dépôt ou code,Freqtrade,https://github.com/freqtrade/freqtrade,Fiche 02
+S13,Données ou documentation,lookahead-analysis de Freqtrade,https://www.freqtrade.io/en/latest/lookahead-analysis/,Fiche 02
+S14,Publication X,Publication · @RohOnChain,https://x.com/rohonchain/status/2135396213910581658,Fiche 03
+S15,Publication X,Publication · @eng_khairallah1,https://x.com/eng_khairallah1/status/2135374551097745913,Fiche 04
+S16,Publication X,Publication · @0xKodr,https://x.com/0xkodr/status/2133301191635550209,Fiche 05
+S17,Publication X,Publication · @Naiivy9,https://x.com/naiivy9/status/2132830840820277420,Fiche 06
+S18,Publication X,Publication · @RitOnchain,https://x.com/ritonchain/status/2136446892708077854,Fiche 07
+S19,Publication X,Publication · @itsbramo,https://x.com/itsbramo/status/2136484672708260274,Fiche 08
+S20,Dépôt ou code,PumpDesk,https://github.com/swcstudiospace/PumpDesk,Fiche 08
+S21,Données ou documentation,Archives d’OKX Europe,https://www.okx.com/fr-fr/historical-data,Fiche 09
+S22,Données ou documentation,Échantillons Tardis,https://docs.tardis.dev/downloadable-csv-files/overview,Fiche 09
+S23,Données ou documentation,Exemples BTCUSDT,https://docs.tardis.dev/historical-data-details/binance-futures,Fiche 09
+S24,Dépôt ou code,Dépôt Python de Kevin Sheppard,https://github.com/bashtage/arch,Fiche 10
+S25,Données ou documentation,Profil à Oxford,https://www.economics.ox.ac.uk/people/kevin-sheppard,Fiche 10
+S26,Données ou documentation,Méthode SPA de Hansen,https://arch.readthedocs.io/en/stable/multiple-comparison/multiple-comparison-reference.html,Fiche 10
+S27,Données ou documentation,Exemples,https://arch.readthedocs.io/en/latest/multiple-comparison/multiple-comparison_examples.html,Fiche 10
+S28,Recherche,"Schmeling, Schrimpf et Todorov, document de travail 1087 de la Banque des règlements internationaux",https://www.bis.org/publications/working-paper-1087-crypto-carry,Fiche 11
+S29,Recherche,"Ackerer, Hugonnier et Jermann sur les contrats perpétuels",https://www.nber.org/papers/w32936,Fiche 11
+S30,Données ou documentation,"Dune, échanges par étape",https://dune.com/docs/data-catalog/curated/dex-trades/solana/solana-dex-trades,Fiche 12
+S31,Données ou documentation,Échanges agrégés par Jupiter,https://dune.com/docs/data-catalog/curated/dex-trades/solana/jupiter-aggregator-trades,Fiche 12
+S32,Dépôt ou code,Code SQL de Spellbook,https://github.com/duneanalytics/spellbook,Fiche 12
+S33,Données ou documentation,Conditions d’accès,https://dune.com/pricing,Fiche 12
+S34,Recherche,"Liu, Tsyvinski et Wu, Journal of Finance, 2022, avec code de réplication en annexe",https://doi.org/10.1111/jofi.13119,Fiche 13
+S35,Recherche,"Ammann, Burdorf, Liebi et Stöckl, Université de Saint-Gall",https://alexandria.unisg.ch/entities/publication/ed11eb12-4cd1-4e08-b3a4-f577ad6e4a66,Fiche 13
+S36,Régulateur,Données trimestrielles de la SEC,https://www.sec.gov/data-research/sec-markets-data/insider-transactions-data-sets,Fiche 14
+S37,Régulateur,Diffusion des dépôts EDGAR,https://www.sec.gov/search-filings/edgar-application-programming-interfaces,Fiche 14
+S38,Régulateur,Notice du Form 4,https://www.sec.gov/file/form4pdf,Fiche 14
+S39,Dépôt ou code,EdgarTools de Dwight Gunning,https://github.com/dgunning/edgartools,Fiche 14
+S40,Recherche,"Cohen, Malloy et Pomorski, Journal of Finance, 2012",https://doi.org/10.1111/j.1540-6261.2012.01740.x,Fiche 14
+S41,Recherche,annexe,https://afajof.org/wp-content/uploads/files/supplements/Decoding_Inside_Information-.pdf,Fiche 14
+S42,Recherche,"Oenschläger et Möllenhoff, Finance Research Letters, 2025, tableau 1",https://doi.org/10.1016/j.frl.2024.106514,Fiche 14
+S43,Données ou documentation,"Andrew Y. Chen et Tom Zimmermann, Critical Finance Review, 2022",https://www.openassetpricing.com/,Fiche 15
+S44,Données ou documentation,Données disponibles sans compte,https://www.openassetpricing.com/data/,Fiche 15
+S45,Dépôt ou code,Dépôt CrossSection,https://github.com/OpenSourceAP/CrossSection,Fiche 15
+S46,Recherche,"Jensen, Kelly et Pedersen, Journal of Finance, 2023",https://doi.org/10.1111/jofi.13249,Fiche 16
+S47,Données ou documentation,Séries précalculées,https://jkpfactors.com/data,Fiche 16
+S48,Données ou documentation,Documentation des pays,https://data.jkpfactors.com/documents/Documentation.pdf,Fiche 16
+S49,Dépôt ou code,Dépôt Python,https://github.com/bkelly-lab/jkp-data,Fiche 16
+S50,Données ou documentation,le fonctionnement et les risques décrits par OKX,https://www.okx.com/en-eu/help/xi-arbitrage,Projets
+S51,Données ou documentation,Claude Pro,https://support.claude.com/en/articles/8325606-what-is-the-pro-plan,Architecture
+S52,Données ou documentation,Facturation de l’API,https://support.claude.com/en/articles/9876003-why-is-claude-api-usage-billed-separately-from-my-paid-claude-plan,Architecture
+S53,Données ou documentation,Claude Code,https://code.claude.com/docs/en/overview,Architecture
+S54,Régulateur,AMF,https://bdif.amf-france.org/back/api/v1/documents/2026/226C2137/D2ECE6AC1E1788C41A13C78A66DAA1EE1447A7C916BB3AECE80B67845D4D53C0.pdf,Archive · Belgrano
+S55,Données ou documentation,Euronext,https://live.euronext.com/fr/product/equities/FR0000130692-XPAR,Archive · Belgrano
+S56,Données ou documentation,Calendrier indicatif,https://www.webdisclosure.fr/press-release/chargeurs-epa-bgo-communique-de-depot-dun-projet-doffre-publique-de-rachat-etabli-par-belgrano-portant-sur-un-maximum-de-2589285-actions-belgrano-en-vue-de-la-reduction-de-son-capital-TZdplSgQLft,Archive · Belgrano
+S57,Données ou documentation,FAQ officielle,https://lapremierebrique.crisp.help/fr/article/comment-revendre-mes-investissements-en-cours-1vrwefk/,Archive · La Première Brique
+S58,Données ou documentation,Relevé de novembre,https://argent-et-salaire.com/forum/la-premiere-brique/la-premiere-brique-lance-son-marche-secondaire-revendez-vos-investissements-avant-leur-echeance/,Archive · La Première Brique
+S59,Régulateur,"Document SEC, § 1, 3 et 14",https://www.sec.gov/Archives/edgar/data/1273441/000119312526503422/d210275dex99a1a.htm,Archive · Gran Tierra
+S60,Données ou documentation,Cours historique,https://stockanalysis.com/stocks/gte/history/,Archive · Gran Tierra
+S61,Données ou documentation,Tendance sur les mois 12 à 2 · Kenneth French,https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/Data_Library/det_mom_factor.html,H07 et H08
+S62,Recherche,Achats groupés de dirigeants · étude de 2019,https://ideas.repec.org/a/bla/jfnres/v42y2019i2p331-360.html,H06
+S63,Dépôt ou code,Données d’analyse avec DuckDB,https://github.com/duckdb/duckdb,Infrastructure
+S64,Dépôt ou code,Calcul de tables avec Polars,https://github.com/pola-rs/polars,Infrastructure
+S65,Dépôt ou code,NumPy,https://github.com/numpy/numpy,Infrastructure
+S66,Dépôt ou code,pandas,https://github.com/pandas-dev/pandas,Infrastructure
+S67,Dépôt ou code,Connecteurs de données de marché CCXT,https://github.com/ccxt/ccxt,Option M3
+S68,Dépôt ou code,Modèles à états cachés hmmlearn,https://github.com/hmmlearn/hmmlearn,Option M2
+S69,Dépôt ou code,Classification avec CatBoost,https://github.com/catboost/catboost,Option M2
