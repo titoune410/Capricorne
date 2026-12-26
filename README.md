@@ -13,6 +13,7 @@ L’idée centrale est de **comparer plusieurs règles à partir des mêmes occa
 | Pour… | Consulter |
 |---|---|
 | Comprendre les difficultés des essais précédents | [Bilan de la collecte et de la copie de transactions](docs/bilan.md) |
+| Retrouver les essais chiffrés de Kiwi et Capricorne Copy | [Bilan du 16 novembre 2026](docs/archives/Bilan%20bots%20copy%20trading.md) · [Bilan du 20 décembre 2026](docs/archives/bilan-bots-copy-trading%20v2.md) |
 | Retrouver les publications X, les études et leurs limites | [Carnet de recherche · 16 fiches](docs/carnet.md) et [index des 69 sources](docs/sources.csv) |
 | Distinguer le projet de recherche des stratégies candidates | [Cinq modèles envisagés](docs/projets.md) et [douze hypothèses](docs/hypotheses.csv) |
 | Examiner les outils existants et leurs limites | [Guide des dépôts GitHub](docs/depots.md) |
